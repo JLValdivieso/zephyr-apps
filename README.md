@@ -117,17 +117,17 @@ west sdk install
 This repository provides an external application that can be compiled
 and executed on **QEMU**.
 
-Navigate to the `zephyr_demo` directory and run:
+Navigate to the `zephyr_apps` directory and run:
 
 ``` bash
 export ZEPHYR_BASE=$(pwd)/zephyrproject/zephyr
-west build -p always -b qemu_riscv64 app
+west build -p always -b qemu_riscv64 semaphore
 ```
 
 to run the application for cva6 core run:
 ``` bash
 export ZEPHYR_BASE=$(pwd)/zephyrproject/zephyr
-west build -p always -b cv64a6_genesys_2 app
+west build -p always -b cv64a6_genesys_2 semaphore
 ``` 
 After compilation, the build system will generate a **build** directory.
 
